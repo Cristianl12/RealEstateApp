@@ -35,18 +35,19 @@ namespace RealEstateApp.Infrastructure.Persistence
                     );
                 #endregion
 
-                #region repositories IOC
-                services.AddScoped(typeof(IGenericRepository<>), typeof(GenericRepository<>));
-              
-                services.AddScoped<IPropertyRepository, PropertyRepository>();
-                services.AddScoped<IPropertyTypeRepository, PropertyTypeRepository>();
-                services.AddScoped<ISalesTypeRepository, SalesTypeRepository>();
-                services.AddScoped<IFeatureRepository, FeatureRepository>();
-                services.AddScoped<IFavoritePropertyRepository, FavoritePropertyRepository>();
-                services.AddScoped<IMessageRepository, MessageRepository>();
-                services.AddScoped<IOfferRepository, OfferRepository>();
-                #endregion
             }
+
+            #region repositories IOC
+            services.AddScoped(typeof(IGenericRepository<>), typeof(GenericRepository<>));
+
+            services.AddScoped<IPropertyRepository, PropertyRepository>();
+            services.AddScoped<IPropertyTypeRepository, PropertyTypeRepository>();
+            services.AddScoped<ISalesTypeRepository, SalesTypeRepository>();
+            services.AddScoped<IFeatureRepository, FeatureRepository>();
+            services.AddScoped<IFavoritePropertyRepository, FavoritePropertyRepository>();
+            services.AddScoped<IMessageRepository, MessageRepository>();
+            services.AddScoped<IOfferRepository, OfferRepository>();
+            #endregion
         }
     }
 }
